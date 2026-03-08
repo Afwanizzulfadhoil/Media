@@ -1,0 +1,5 @@
+{
+  "name": "MediaVault",
+  "description": "Upload and manage your images and videos with MongoDB storage.",
+  "requestFramePermissions": []
+}
